@@ -1,16 +1,16 @@
 # Diana
-  * **Worked on**: 
-  * **Issues**: 
-  * **TODO**: 
+  * **Worked on**: Trailhead
+  * **Issues**:    None
+  * **TODO**:      Project and Trailhead
 # Deep
-  * **Worked on**: 
-  * **Issues**: 
-  * **TODO**: 
+  * **Worked on**: Trailhead
+  * **Issues**:    None
+  * **TODO**:      Project and Trailhead
 # Raksha 
-  * **Worked on**: 
-  * **issues**: 
-  * **TODO**: 
+  * **Worked on**: Trailhead
+  * **issues**:    None
+  * **TODO**:      Project and Trailhead
 # Trevor
-  * **Worked on**: 
-  * **Issues**: 
-  * **TODO**: 
+  * **Worked on**: Trailhead and Helped Classmates
+  * **Issues**:    None
+  * **TODO**:      Project and Trailhead
