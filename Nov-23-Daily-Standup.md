@@ -1,19 +1,19 @@
-# Deep:
-* Worked on:
-* Issues:
-* To-Do:
+# Raksha:
+* Worked on: Trail Head
+* Issues:    None
+* To-Do:    TrailHead 
 
-# Deep:
-* Worked on:
-* Issues:
-* To-Do:
+# Trevor: 
+* Worked on: Finished UI Customization
+* Issues:   None
+* To-Do:  Data Security
 
-# Deep:
-* Worked on:
-* Issues:
-* To-Do:
+# Deep:    
+* Worked on: UI Customization
+* Issues:   None
+* To-Do:  TrailHead
 
-# Deep:
-* Worked on:
-* Issues:
-* To-Do:
+# Diana:
+* Worked on: Catching up - Notes
+* Issues:  None
+* To-Do:   TrailHead
