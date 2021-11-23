@@ -15,5 +15,5 @@
 
 # Diana:
 * Worked on: Catching up - Notes
-* Issues:  None
+* Issues:  -Struggling to stay focused on task.
 * To-Do:   TrailHead
