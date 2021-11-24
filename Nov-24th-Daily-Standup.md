@@ -1,19 +1,19 @@
 # Deep:
-* Worked on:
-* Issues:
-* To-Do:
+* Worked on: Reviewed 
+* Issues:    None
+* To-Do:     Trail Head
 
-# Raksha:
-* Worked on:
-* Issues:
-* To-Do:
+# Raksha:   
+* Worked on:  Completed Data Security
+* Issues:     None
+* To-Do:      Project
 
 # Trevor:
-* Worked on:
-* Issues:
-* To-Do:
+* Worked on: Project
+* Issues:    None
+* To-Do:     Trail Head
 
 # Diana:
-* Worked on:
-* Issues:
-* To-Do:
+* Worked on: Reviewed
+* Issues:    None
+* To-Do:     Project and Prepare for post holiday exams.
