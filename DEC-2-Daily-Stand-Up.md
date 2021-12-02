@@ -1,19 +1,19 @@
 Deep:
-Worked on: 
-Issues:
-To-Do: 
+Worked on: practiced standard object, worked with flow
+Issues: got error in using flow
+To-Do: project 0
 
 Raksha:
-Worked on: 
+Worked on: standard object to implement in project 0
 Issues: 
-To-Do: 
+To-Do: complete project 0
 
 Trevor:
-Worked on:  
+Worked on: Trailhead 
 Issues: 
-To-Do: 
+To-Do: trailhead and project0
 
-Diana:
-Worked on: 
+Diana: 
+Worked on: project 0
 Issues: 
-To-Do: 
+To-Do: project 0
