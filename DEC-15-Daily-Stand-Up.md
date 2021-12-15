@@ -16,4 +16,4 @@ To-Do: trigger and lwc
 Diana: 
 Worked on: Trigger, setup vscode
 Issues: 
-To-Do: lwv
+To-Do: lwc
