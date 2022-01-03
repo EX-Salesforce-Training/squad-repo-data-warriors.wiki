@@ -1,0 +1,3 @@
+Trevor - Not much over the holiday weekend. Just got back from vacation, glanced over trailheads for Aura Components and watched some of the videos from workdays, but has a lot of catchup to do from the weekend. Today will implement trigger(s) for the project, and hopefully get all testing done for those trigger(s).
+
+Todd - Similar situation, not much done over the holiday, today is wanting to make sure we can use package based dev to send to each other.
